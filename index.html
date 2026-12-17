@@ -44,29 +44,14 @@
     }
 
     header {
-      padding: 12px 0 32px;
+      padding: 0 4px 24px;
     }
 
     .brand {
-      display: flex;
-      align-items: center;
-      gap: 12px;
       color: var(--heading);
-      font-size: 24px;
+      font-size: 26px;
       font-weight: 750;
-      letter-spacing: -0.5px;
-    }
-
-    .brand-icon {
-      width: 44px;
-      height: 44px;
-      display: grid;
-      place-items: center;
-      background: var(--primary);
-      color: white;
-      border-radius: 14px;
-      font-size: 25px;
-      font-weight: 700;
+      letter-spacing: -0.8px;
     }
 
     main {
@@ -78,32 +63,26 @@
     }
 
     .hero {
-      padding: 44px 40px;
+      padding: 36px 40px;
       background: var(--soft-blue);
       border-bottom: 1px solid var(--border);
     }
 
     h1 {
-      font-size: clamp(32px, 5vw, 42px);
+      font-size: clamp(30px, 5vw, 40px);
       line-height: 1.2;
       letter-spacing: -1.5px;
       color: var(--heading);
-      margin: 0 0 14px;
+      margin: 0;
       font-weight: 750;
     }
 
-    .date {
-      color: var(--muted);
-      font-size: 13px;
-      margin: 0;
-    }
-
     .content {
-      padding: 12px 40px 40px;
+      padding: 12px 40px 30px;
     }
 
     .intro {
-      padding: 20px 0 8px;
+      padding: 24px 0;
       font-size: 16px;
     }
 
@@ -132,38 +111,11 @@
     a {
       color: var(--primary);
       text-decoration: none;
-      font-weight: 600;
+      font-weight: 500;
     }
 
     a:hover {
       text-decoration: underline;
-    }
-
-    .contact {
-      margin-top: 12px;
-      padding: 28px;
-      border-radius: 16px;
-      border: 1px solid var(--border);
-      background: var(--soft-blue);
-    }
-
-    .contact-link {
-      display: inline-flex;
-      align-items: center;
-      gap: 10px;
-      margin-top: 18px;
-      padding: 10px 20px;
-      border-radius: 10px;
-      background: var(--primary);
-      color: #ffffff;
-      font-size: 14px;
-      font-weight: 600;
-      transition: opacity 0.2s ease;
-    }
-
-    .contact-link:hover {
-      text-decoration: none;
-      opacity: 0.85;
     }
 
     a:focus-visible {
@@ -178,13 +130,17 @@
       padding-top: 28px;
     }
 
+    footer p + p {
+      margin-top: 5px;
+    }
+
     @media (max-width: 600px) {
       .container {
         padding: 24px 16px;
       }
 
       header {
-        padding-bottom: 24px;
+        padding-bottom: 20px;
       }
 
       main {
@@ -192,19 +148,15 @@
       }
 
       .hero {
-        padding: 30px 24px;
+        padding: 28px 24px;
       }
 
       .content {
-        padding: 8px 24px 24px;
+        padding: 6px 24px 16px;
       }
 
       section {
         padding: 22px 0;
-      }
-
-      .contact {
-        padding: 22px;
       }
     }
 
@@ -221,12 +173,6 @@
         --soft-blue: #162238;
         --shadow: none;
       }
-
-      .brand-icon,
-      .contact-link {
-        background: #2563eb;
-        color: #ffffff;
-      }
     }
   </style>
 </head>
@@ -235,17 +181,13 @@
   <div class="container">
 
     <header>
-      <div class="brand">
-        <div class="brand-icon" aria-hidden="true">A</div>
-        <span>Ashpazi</span>
-      </div>
+      <div class="brand">Ashpazi</div>
     </header>
 
     <main>
 
       <div class="hero">
         <h1>Privacy Policy</h1>
-        <p class="date">Effective date: December 17, 2026</p>
       </div>
 
       <div class="content">
@@ -359,27 +301,9 @@
 
           <p>
             We may update this Privacy Policy when the application
-            or its services change. The updated policy and its
-            effective date will be published on this page.
+            or its services change. Any updates will be published
+            on this page.
           </p>
-        </section>
-
-        <section class="contact">
-          <h2>Contact Us</h2>
-
-          <p>
-            If you have any questions or concerns regarding this
-            Privacy Policy, please contact the Ashpazi developer.
-          </p>
-
-          <a
-            class="contact-link"
-            href="https://t.me/mohammadozair"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Contact via Telegram
-          </a>
         </section>
 
       </div>
@@ -387,7 +311,17 @@
     </main>
 
     <footer>
-      &copy; 2026 Ashpazi. All rights reserved.
+      <p>&copy; 2026 Ashpazi. All rights reserved.</p>
+
+      <p>
+        <a
+          href="https://t.me/mohammadozair"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Privacy Contact
+        </a>
+      </p>
     </footer>
 
   </div>
